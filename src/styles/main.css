@@ -1,0 +1,41 @@
+@import url('@lfh/ui/styles/main.css');
+
+body {
+  background-color: #f0f0f0;
+}
+
+@layer base {
+  :root {
+    --primary: 41 100% 68%; /* Main brand color - golden yellow (#FFCC5E) */
+    --primary-foreground: 0 0% 0%; /* Black text on primary background (#000000) */
+
+    /* Required shadcn variables */
+    --background: 0 0% 100%; /* Page background - white (#ffffff) */
+    --foreground: 40 20% 20%; /* Main text color - dark brown (#3d3a2e) */
+    --card: 0 0% 100%; /* Card background - white (#ffffff) */
+    --card-foreground: 40 20% 20%; /* Card text - dark brown (#3d3a2e) */
+    --popover: 0 0% 100%; /* Popover background - white (#ffffff) */
+    --popover-foreground: 40 20% 20%; /* Popover text - dark brown (#3d3a2e) */
+    --secondary: 41 100% 97%; /* Secondary button/element color - very light golden (#fffcf5) */
+    --secondary-foreground: 40 90% 30%; /* Text on secondary elements - dark golden (#8a7511) */
+    --muted: 41 30% 95%; /* Muted/inactive element background - pale golden (#f7f5ee) */
+    --muted-foreground: 40 20% 45%; /* Text on muted elements - medium brown (#8a8160) */
+    --accent: 41 80% 95%; /* Accent/highlight color - light golden (#fff7e6) */
+    --accent-foreground: 41 100% 30%; /* Text on accent elements - dark golden (#995e00) */
+    --destructive: 0 84.2% 60.2%; /* Destructive/error color - red (#f03e3e) */
+    --destructive-foreground: 0 0% 98%; /* Text on destructive elements - off-white (#fafafa) */
+    --border: 41 30% 90%; /* Border color - light golden gray (#ece9de) */
+    --input: 41 30% 90%; /* Input field border/background - light golden gray (#ece9de) */
+    --ring: 41 100% 68%; /* Focus ring - same as primary golden (#FFCC5E) */
+
+    --sidebar-background: 41 100% 97%; /* Sidebar background - very light golden (#fffcf5) */
+    --sidebar-foreground: 40 20% 20%; /* Sidebar text - dark brown (#3d3a2e) */
+    --sidebar-primary: 41 100% 68%; /* Sidebar primary elements - same as main primary (#FFCC5E) */
+    --sidebar-primary-foreground: 0 0% 0%; /* Text on sidebar primary elements - black (#000000) */
+    --sidebar-accent: 41 100% 95%; /* Sidebar highlight color - very light golden (#fff7e6) */
+    --sidebar-accent-foreground: 41 95% 25%; /* Text on sidebar accent elements - darker golden (#7d5c0b) */
+    --sidebar-border: 41 100% 90%; /* Sidebar border - light golden (#ffe9cc) */
+
+    --radius: 0.75rem;
+  }
+}

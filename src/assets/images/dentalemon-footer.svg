@@ -1,0 +1,52 @@
+<svg width="1920" height="326" viewBox="0 0 1920 326" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Footer Background -->
+<rect width="1920" height="326" fill="#FFFFFF"/>
+
+<!-- Centered Logo -->
+<g transform="translate(360, 40)">
+  <!-- Lemon Drop Icon -->
+  <g transform="translate(0, 0)">
+    <path d="M100 0C100 0 143 43 143 100C143 141.421 109.421 175 68 175C26.5786 175 -7 141.421 -7 100C-7 43 36 0 36 0L68 36L100 0Z" fill="#E5AD0E"/>
+    <ellipse cx="68" cy="104" rx="65" ry="68" fill="#FFCC5E"/>
+    <ellipse cx="54" cy="89" rx="18" ry="21" fill="#FFF9E6" opacity="0.4"/>
+  </g>
+
+  <!-- DENTALEMON Text -->
+  <g transform="translate(200, 36)">
+    <!-- D -->
+    <path d="M0 0H43C71 0 96 25 96 57V96C96 128 71 153 43 153H0V0ZM29 32V121H43C54 121 68 110 68 96V57C68 43 54 32 43 32H29Z" fill="#E5AD0E"/>
+
+    <!-- E -->
+    <path d="M128 0H217V32H157V61H203V93H157V121H221V153H128V0Z" fill="#E5AD0E"/>
+
+    <!-- N -->
+    <path d="M249 0H278L328 93V0H357V153H328L278 60V153H249V0Z" fill="#E5AD0E"/>
+
+    <!-- T -->
+    <path d="M388 0H506V32H467V153H438V32H388V0Z" fill="#E5AD0E"/>
+
+    <!-- A -->
+    <path d="M541 153L588 0H623L670 153H638L631 125H580L573 153H541ZM605 32L588 96H623L605 32Z" fill="#E5AD0E"/>
+
+    <!-- L -->
+    <path d="M701 0H730V121H779V153H701V0Z" fill="#E5AD0E"/>
+
+    <!-- E -->
+    <path d="M811 0H900V32H840V61H886V93H840V121H904V153H811V0Z" fill="#E5AD0E"/>
+
+    <!-- M -->
+    <path d="M936 0H965L990 78L1015 0H1044V153H1015V75L990 153L965 75V153H936V0Z" fill="#FFCC5E"/>
+
+    <!-- O -->
+    <path d="M1075 0H1118C1151 0 1175 25 1175 57V96C1175 128 1151 153 1118 153H1075C1042 153 1018 128 1018 96V57C1018 25 1042 0 1075 0ZM1047 57V96C1047 110 1056 121 1075 121H1118C1133 121 1146 110 1146 96V57C1146 43 1133 32 1118 32H1075C1056 32 1047 43 1047 57Z" fill="#FFCC5E"/>
+
+    <!-- N -->
+    <path d="M1207 0H1236L1286 93V0H1315V153H1286L1236 60V153H1207V0Z" fill="#FFCC5E"/>
+  </g>
+</g>
+
+<!-- Tagline/Description (Optional) -->
+<text x="960" y="260" font-family="Arial, sans-serif" font-size="24" fill="#666666" text-anchor="middle">
+  Comprehensive Dental Practice Management System
+</text>
+</svg>

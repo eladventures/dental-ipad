@@ -1,0 +1,85 @@
+{
+  "name": "dentalemon-ipad",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/dentalemon-ipad/src",
+  "tags": [],
+  "targets": {
+    "dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run dev",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run build",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "preview": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run preview",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run test:unit",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "e2e": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run test:e2e",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "test:e2e:dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run test:e2e:dev",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run typecheck",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "tauri:dev": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run tauri:dev",
+        "cwd": "apps/dentalemon-ipad"
+      }
+    },
+    "tauri:build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run tauri:build",
+        "cwd": "apps/dentalemon-ipad"
+      },
+      "dependsOn": ["build"]
+    },
+    "build-desktop": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "npm run tauri:build",
+        "cwd": "apps/dentalemon-ipad"
+      },
+      "dependsOn": ["build"]
+    }
+  },
+  "implicitDependencies": [
+    "sdk",
+    "ui"
+  ]
+}

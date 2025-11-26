@@ -1,0 +1,46 @@
+[package]
+name = "dentalemon"
+version = "10.0.8"
+description = "DentaLemon Desktop - Dental practice management system"
+authors = ["MYCURE Inc."]
+license = "Proprietary"
+repository = "https://github.com/mycurelabs/monorepo"
+edition = "2021"
+rust-version = "1.77.2"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "dentalemon_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.4.1", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.8.5", features = ["devtools", "tray-icon"] }
+tauri-plugin-log = "2.0.0"
+tokio = { version = "1.0", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+anyhow = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+tauri-plugin-single-instance = "2.3.4"
+tauri-plugin-dialog = "2.0"
+tauri-plugin-opener = "2.5"
+tauri-plugin-updater = "2.0"
+tauri-plugin-fs = "2.0"
+tauri-plugin-shell = "2.0"
+tauri-plugin-http = "2.0"
+tauri-plugin-process = "2.0"
+tauri-plugin-devtools = "2.0"
+tauri-plugin-clipboard-manager = "2.0"
+service-manager = "0.8"
+reqwest = "0.12"
+maestro = { path = "../../../services/maestro" }
+directories = "5.0"
+nanoid = "0.4"
+url = "2.5"

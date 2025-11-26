@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Dentalemon needs access to your camera for scanning QR codes and taking patient photos</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Dentalemon needs access to your photo library to save and upload patient photos</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Dentalemon needs permission to save images to your photo library</string>
+    <key>NSPrintingUsageDescription</key>
+    <string>Dentalemon needs access to printing for medical records and reports</string>
+</dict>
+</plist>
